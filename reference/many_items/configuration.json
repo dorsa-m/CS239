@@ -1,0 +1,40 @@
+{
+  "sizes": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "horizon": 20000,
+  "runs": 1000,
+  "static_samples_per_case": 500000,
+  "master_seed": 20261208,
+  "case_seed": "seed + 100000*family_index + 100*n; online adds 1",
+  "families": {
+    "fixed_gap": "one weight 4; n-1 weights 1; outside weight 1",
+    "fixed_share": "one weight 2*n; n-1 weights 1; outside weight 1"
+  },
+  "costs": {
+    "first": 0.01,
+    "every_other_position": 1.9672893784312724
+  },
+  "consumer_ties": "uniform random among equal reservations, independent of utility draws",
+  "learner_ties": "fixed uniform random item priorities per run, shared across policies",
+  "feedback": "display and final choice only; UCB uses conversion only",
+  "online_sampling": "integrated final-choice laws; common independent uniforms across policies per run and round",
+  "static_sampling": "direct optimal search on paired Gumbel utility draws; independent from online feedback",
+  "regret": "expected welfare of best display minus that of selected display, accumulated; no realized welfare learner feedback",
+  "effective_actions": "n top-item choices; lower positions have equal costs and randomized inspection ties",
+  "search_aware_candidates": "n possible identities of the single premium item; magnitude, costs and search model known",
+  "uncertainty": "online SE across independent runs; static SE of paired per-consumer differences",
+  "versions": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+    "numpy": "2.3.4",
+    "scipy": "1.16.2",
+    "matplotlib": "3.10.7"
+  },
+  "seconds": 257.364133467
+}

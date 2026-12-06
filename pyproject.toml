@@ -1,0 +1,21 @@
+[project]
+name = "limited-consideration"
+version = "1.0.0"
+description = "Reproduction code for 'Limited User Consideration': search-aware ranking and welfare regret"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = ["numpy==2.3.4", "scipy==1.16.2", "matplotlib==3.10.7"]
+
+[project.optional-dependencies]
+notebook = ["jupyterlab==4.6.7", "ipykernel==7.4.0", "nbconvert==7.17.2"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["limited_consideration", "limited_consideration.experiments"]
+
+[tool.ruff]
+line-length = 110

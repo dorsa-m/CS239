@@ -1,0 +1,10 @@
+# Exact versions used to produce reference/ and every number in the paper.
+# Python 3.11-3.14 (tested with CPython 3.13 and 3.12).
+numpy==2.3.4
+scipy==1.16.2
+matplotlib==3.10.7
+
+# Notebook front end (not needed for scripts/ or tests/).
+jupyterlab==4.6.7
+ipykernel==7.4.0
+nbconvert==7.17.2
